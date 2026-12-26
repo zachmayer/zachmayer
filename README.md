@@ -1,15 +1,15 @@
-### Experience
-Data Scientist · Vice President · [Kaggle Grandmaster](https://www.kaggle.com/zachmayer)
+# Zach Deane-Mayer
 
+### Data Scientist · Vice President · [Kaggle Grandmaster](https://www.kaggle.com/zachmayer)
 - 🦆 Director, Data Science @DuckDuckGo — Built DDG's Internal AI platform, now fighting AI-powered fraud at web scale
-- 🤖 Head of AI/ML @AI Insight Solutions — Advised CEOs/CTOs on AI strategy.
-- 🧠 Former VP Data Science @DataRobot — Founded Generative AI & Visual AI teams
+- 🤖 Head of AI/ML @AI Insight Solutions — Advised CEOs/CTOs on AI strategy
+- 🧠 Former VP Data Science @DataRobot — Led 70+ Engineers, founded DataRobot's Generative AI & Visual AI teams
 
-### Projects
-🤝 Cooperative Alignment · 📈 Data Science · 🔧 ML · 🐍 Python
-
-- 🐢 [caretEnsemble](https://cran.r-project.org/web/packages/caretEnsemble/index.html) — Maintaining the best R package for model stacking for over 10 years!
-- 🔮 [Everything is Tokens Benchmark](https://github.com/zachmayer/everything-is-tokens) — Open-source LLMs
-- 🔮 [Shannon Game Benchmark](https://github.com/zachmayer/shannon-game) — Closed-source LLMs
+### R/Python · AI/ML/DS
+- 🐢 [caretEnsemble](https://cran.r-project.org/web/packages/caretEnsemble/index.html) — The best R package for model stacking, 10+ years and counting!
 - 💾 [BackBlaze Analysis](https://github.com/zachmayer/backblaze_analysis) — Use my analysis to choose your next hard drive!
+- 🔮 [Everything is Tokens Benchmark](https://github.com/zachmayer/everything-is-tokens) — Perplexity-based benchmark for open-source LLMs
+- 🔮 [Shannon Game Benchmark](https://github.com/zachmayer/shannon-game) — Approximate perplexity benchmark for closed-source LLMs
 - 💡 [3 patents](https://patents.google.com/?inventor=Mayer&assignee=DataRobot&country=US&dups=language)
+
+Cooperative Alignment is our best shot at making AI go well.
