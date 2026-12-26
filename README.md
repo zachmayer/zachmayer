@@ -1,4 +1,4 @@
-Data Scientist · Vice President· Kaggle Grandmaster
+Data Scientist · Vice President · Kaggle Grandmaster
 
 - 🦆 Director, Data Science @DuckDuckGo — Built DDG's Internal AI platform, now fighting AI-powered fraud at web scale
 - 🤖 Head of AI/ML @AI Insight Solutions
