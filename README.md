@@ -2,8 +2,8 @@ Data Scientist · Vice President · [Kaggle Grandmaster](https://www.kaggle.com/
 
 ### Experience
 - 🦆 Director, Data Science @DuckDuckGo — Built DDG's Internal AI platform, now fighting AI-powered fraud at web scale
-- 🤖 Head of AI/ML @AI Insight Solutions
-- 🧠 Former VP Data Science @DataRobot — founded Generative AI & Visual AI teams
+- 🤖 Head of AI/ML @AI Insight Solutions — Advised CEOs/CTOs on AI strategy.
+- 🧠 Former VP Data Science @DataRobot — Founded Generative AI & Visual AI teams
 
 ### Projects
 - 🐢 [caretEnsemble](https://cran.r-project.org/web/packages/caretEnsemble/index.html) — Maintaining the best R package for model stacking for over 10 years!
