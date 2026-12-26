@@ -5,6 +5,7 @@
 - 🐢 [caretEnsemble](https://cran.r-project.org/web/packages/caretEnsemble/index.html) — Maintaining the best R package for model stacking for over 10 years!
 - 🔮 [Everything is Tokens Benchmark](https://github.com/zachmayer/everything-is-tokens) — Open-source LLMs
 - 🔮 [Shannon Game Benchmark](https://github.com/zachmayer/shannon-game) — Closed-source LLMs
+- 💾 [BackBlaze Analysis](https://github.com/zachmayer/backblaze_analysis) — Use my analysis to choose your next hard drive purchase!
 - 💡 [3 patents](https://patents.google.com/?inventor=Mayer&assignee=DataRobot&country=US&dups=language)
 
 | 🤝 Cooperative Alignment | 📈 Data Science | 🔧 ML | 🐍 Python |
