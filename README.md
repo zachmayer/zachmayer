@@ -7,4 +7,5 @@
 - 🔮 [Shannon Game Benchmark](https://github.com/zachmayer/shannon-game) — Closed models
 - 🔮 [Everything Benchmark](https://github.com/zachmayer/everything-is-tokens) — Open models
 
-🤝 Cooperative Alignment | 📈 Data Science | 🔧  ML | 🐍 Python
+| 🤝 Cooperative Alignment | 📈 Data Science | 🔧 ML | 🐍 Python |
+|---|---|---|---|
