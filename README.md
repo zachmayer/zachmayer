@@ -1,6 +1,6 @@
 # Zach Deane-Mayer
 
-### Data Scientist · Vice President · [Kaggle Grandmaster](https://www.kaggle.com/zachmayer)
+### Data Scientist · Technical Executive · [Kaggle Grandmaster](https://www.kaggle.com/zachmayer)
 - 🦆 Director, Data Science @DuckDuckGo — Built DDG's Internal AI platform, now fighting AI-powered fraud at web scale
 - 🤖 Head of AI/ML @AI Insight Solutions — Advised CEOs/CTOs on AI strategy
 - 🧠 Former VP Data Science @DataRobot — Led 70+ Engineers, founded DataRobot's Generative AI & Visual AI teams
