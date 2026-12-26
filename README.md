@@ -1,5 +1,5 @@
-- 🦆 Director, Data Science @ DuckDuckGo
-- 🤖 Head of AI/ML @ AI Insight Solutions
+- 🦆 Director, Data Science @DuckDuckGo - Built DDG's Internal AI platform, now fighting AI-powered fraud at web scale
+- 🤖 Head of AI/ML @AI Insight Solutions
 - 🧠 Former VP Data Science @ DataRobot — founded Generative AI & Visual AI teams
 - 🏆 [Kaggle Grandmaster](https://www.kaggle.com/zachmayer) — 9th in the Heritage Health Prize
 - 💡 [3 patents](https://patents.google.com/?inventor=Mayer&assignee=DataRobot&country=US&dups=language)
